@@ -115,9 +115,11 @@ const Home: React.FC<HomeProps> = ({ posts, onUpdatePost, onPostPrompt, onNaviga
         ))}
       </div>
 
-      <div className="flex justify-center py-10 opacity-20">
-        <div className="w-6 h-6 border-2 border-jade-500 border-t-transparent rounded-full animate-spin"></div>
-      </div>
+{posts.length === 0 && (
+  <div className="flex justify-center py-10 opacity-20">
+    <div className="w-6 h-6 border-2 border-jade-500 border-t-transparent rounded-full animate-spin"></div>
+  </div>
+)}
     </div>
   );
 };

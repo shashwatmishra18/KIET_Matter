@@ -8,7 +8,10 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
+
+// ROUTES
 app.use("/api/data", require("./routes/dataRoutes"));
+app.use("/api/posts", require("./routes/postRoutes")); // 👈 YE ADD KARO
 
 const PORT = process.env.PORT || 5000;
 
